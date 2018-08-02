@@ -3,6 +3,13 @@ Welcome to the DiGraphRooting wiki!
 # DiGraphRooting
 A function that directs the path of edges towards a provided node.
 
+Function:
+rootGraph(G, node)
+G: Only a DiGraph tree.
+node: index of the root node.
+
+Note: requires networkx
+
 Example:
 Directed Graph with all nodes directing path towards node 1 (root node)
 ![](https://raw.githubusercontent.com/sjxki92/DiGraphRooting/master/img/example_original_1.png)
